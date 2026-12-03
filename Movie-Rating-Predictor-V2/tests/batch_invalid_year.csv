@@ -1,0 +1,5 @@
+name,year,runtime,genre,director,star,writer,rating,country
+Valid Record,2018,104,Drama,Greta Gerwig,Saoirse Ronan,Greta Gerwig,PG-13,USA
+Text Year,unknown,104,Drama,Greta Gerwig,Saoirse Ronan,Greta Gerwig,PG-13,USA
+Fractional Year,2020.5,104,Drama,Greta Gerwig,Saoirse Ronan,Greta Gerwig,PG-13,USA
+Year Too Early,1887,104,Drama,Greta Gerwig,Saoirse Ronan,Greta Gerwig,PG-13,USA
